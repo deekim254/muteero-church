@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Muteero Church",
+    "slug": "muteero-church",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "muteero",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F3460"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.muteero.church"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F3460"
+      },
+      "package": "com.muteero.church"
+    },
+    "web": {
+  "favicon": "./assets/favicon.png",
+  "bundler": "metro"
+},
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
